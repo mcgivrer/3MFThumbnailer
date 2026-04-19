@@ -1,0 +1,4 @@
+[Thumbnailer Entry]
+TryExec=/usr/local/bin/3mf-thumbnailer
+Exec=/usr/local/bin/3mf-thumbnailer %i %o %s
+MimeType=model/3mf;application/vnd.ms-3mfdocument;application/x-3mf;
