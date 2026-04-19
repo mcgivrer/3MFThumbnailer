@@ -15,7 +15,7 @@ A thumbnail generator for `.3mf` files on Ubuntu/Debian, enabling file managers 
 | 5        | First `*.png` found anywhere in the archive    | —            |
 
 The extracted image is resized proportionally to the requested thumbnail size using Pillow (LANCZOS resampling) and written as a PNG file.
-
+>
 ## Files
 
 | File                         | Description                                                      |
